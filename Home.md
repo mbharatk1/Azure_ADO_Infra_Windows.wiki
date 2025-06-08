@@ -1,4 +1,4 @@
-🎯 Purpose
+`🎯 Purpose
 Tests connectivity and authentication to iManage Work API before building the full service.
 🔧 Key Features
 1. Configuration Management:
@@ -75,4 +75,4 @@ verify_ssl = false
 🆔 Library ID: DEMO
 ==================================================
 🎉 Connection test completed successfully!
-This component gives you a solid foundation to test your iManage connectivity before building the more complex parts
+This component gives you a solid foundation to test your iManage connectivity before building the more complex parts`
