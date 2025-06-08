@@ -76,3 +76,19 @@ verify_ssl = false
 ==================================================
 🎉 Connection test completed successfully!
 This component gives you a solid foundation to test your iManage connectivity before building the more complex parts`
+
+
+
+`
+ini[iManage]
+server = your-imanage-server.com
+database = your_database_name
+username = your_service_account
+password = your_password
+rest_client_id = your_rest_client_id
+rest_client_secret = your_rest_secret
+
+[Connection]
+timeout = 30
+verify_ssl = false
+`
