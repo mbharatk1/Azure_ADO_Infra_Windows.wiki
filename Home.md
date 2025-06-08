@@ -68,7 +68,7 @@ verify_ssl = false
 🎫 Token type: Bearer
 📝 Scope: admin
 ⏳ Expires in: 3600 seconds
-🔑 Access token (first 20 chars): eyJ0eXAiOiJKV1QiLCJh...
+🔑 Access token (first 20 chars): 
 🧪 Testing API call...
 ✅ API test successful!
 📚 Library name: Demo Library
