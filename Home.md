@@ -79,8 +79,7 @@ This component gives you a solid foundation to test your iManage connectivity be
 
 
 
-`
-ini[iManage]
+[iManage]
 server = your-imanage-server.com
 database = your_database_name
 username = your_service_account
@@ -91,4 +90,3 @@ rest_client_secret = your_rest_secret
 [Connection]
 timeout = 30
 verify_ssl = false
-`
